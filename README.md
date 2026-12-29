@@ -1,6 +1,6 @@
 # Avizor Bot — descargas oficiales
 
-**Avizor Bot** es un asistente de automatización para Android y Windows (interfaz en español e inglés). Esta página enlaza las descargas oficiales de la app.
+**Avizor Bot** es un asistente de automatización del juego Evony: The King's Return para Android y Windows (interfaz en español e inglés). Esta página enlaza las descargas oficiales de la app.
 
 ## Descargas (build 2)
 
@@ -13,7 +13,4 @@
 
 ## Planes y pago
 
-- Básico 5 USD/mes (1 cuenta) · Premium 10 USD/mes (3 cuentas) · Súper 25 USD/mes (ilimitado). Prueba gratis de 72 h desde la app.
-- El pago dentro de la app es solo en **USDT (red TRON TRC-20)** y la licencia se activa sola al confirmarse. Al vencer, la app se detiene y avisa para renovar.
-
-El APK «Panel» es de uso interno del autor y no se distribuye.
+- El pago dentro de la app es solo en **USDT (red TRON TRC-20)** y la licencia se activa sola al confirmarse. Al vencer, la app se detiene y avisa para renovar la licencia
