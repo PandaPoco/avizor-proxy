@@ -1,0 +1,48 @@
+AVIZOR — ACUERDO DE LICENCIA DE USO (EULA)
+==========================================
+© 2026 Avizor. Todos los derechos reservados.
+
+1. LICENCIA
+Avizor te concede una licencia de uso personal, no exclusiva e
+intransferible del software, en UN (1) equipo por licencia Básico o por
+PC en Premium, durante 30 días desde la activación (incluye prueba
+gratuita de 72 horas = 1 por equipo). La renovación es manual: al
+vencer, el software detiene sus tareas y muestra la opción de renovar.
+
+2. RESTRICCIONES
+Prohibido: revender, sublicenciar, redistribuir, compartir la licencia
+con terceros, descompilar o crear obras derivadas del código, y eludir
+los mecanismos de activación. Tu licencia queda ligada a tu equipo
+(HWID); moverla a otro equipo requiere soporte manual.
+
+3. SIN GARANTÍA
+El software se entrega «tal cual». Puede dejar de funcionar sin aviso
+si el juego actualiza su protocolo/servidores. No garantizamos la
+continuidad del servicio de licencias más allá de la gracia offline
+incluida (aprox. 3 días tras la última comprobación en línea).
+
+4. RIESGO DEL USUARIO
+El uso de bots puede infringir los términos de servicio del juego y
+acarrear sanciones o la pérdida de la cuenta. Ese riesgo es
+exclusivamente del usuario; Avizor no responde por bans, disputas de
+pago derivadas de un mal uso, ni pérdidas de datos.
+
+5. CUENTAS FAMILIARES
+Los HWID marcados como familiares por el administrador tienen licencia
+gratuita (Básico o Premium según el panel). Siguen sujetas a estas
+condiciones salvo precio.
+
+6. DATOS
+Las credenciales de tu juego se guardan localmente en tu equipo. El
+servidor de licencias solo recibe HWID, estado de la orden y fechas;
+el token de licencia va firmado y no contiene tus credenciales.
+
+Idioma: la versión en español prevalece en caso de discrepancia con
+cualquier traducción automática de este texto en la interfaz.
+
+--- ENGLISH SUMMARY (not the binding text) ---
+Personal, non-transferable license for one PC per license, 30 days,
+manual renewal; free 72h trial per device. No resale, sharing,
+decompiling or activation bypass. Provided "as is" with no warranty;
+the game may break it at any time. Using bots may violate the game's
+terms and get your account penalized — that risk is yours.
