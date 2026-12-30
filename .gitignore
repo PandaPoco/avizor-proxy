@@ -1,0 +1,4 @@
+# Los binarios se publican como assets de la Release, no en el historial git.
+assets/
+*.part
+PUBLISH-CHECKLIST.local.txt
