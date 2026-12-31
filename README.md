@@ -23,7 +23,7 @@ Windows, in Spanish and English.
 - **Android (APK):** https://github.com/PandaPoco/avizor-proxy/releases/download/build-2/Avizor-Bot-0.1.0.apk
   SHA-256: `14ad3bbbcfda0ddef88181368a9d91ceddc8e9f0c47e7990238017d4a9b3361f`
 - **Windows (EXE):** https://github.com/PandaPoco/avizor-proxy/releases/download/build-2/Avizor.exe
-  SHA-256: `f89f442ecdba63aef211421476d46f0403a4087303bb767c7715c1fb69c6d47f`
+  SHA-256: `aca5671c7cdac12d62aafd8d6c38bfd55d98497ac7e0dda0f667a1c7c562ad59`
 - **Página de descargas:** https://avizor-descargas.avizor-licencias.workers.dev
 - **Release completa:** https://github.com/PandaPoco/avizor-proxy/releases/tag/build-2
 
